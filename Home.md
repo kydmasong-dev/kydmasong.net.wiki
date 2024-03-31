@@ -1,1 +1,3 @@
 ## ![KYDMASONG Banner](https://kydmasong-dev.github.io/kydmasong.net/images/pic01.svg)Welcome to the kydmasong.net wiki!
+<p>IGNITING A PASSION FOR TECHNOLOGY IN STUDENTS BY EMPOWERING THEM AS DIGITAL CREATORS.
+BUILDING DYNAMIC AND ENGAGING WEB EXPERIENCES WITH CUTTING-EDGE SKILLS.</p>
